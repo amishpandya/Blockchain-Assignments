@@ -111,7 +111,7 @@ Screenshots included in the repository show:
 - Customer Confirm Delivery view
 - Product Tracker section
 
-These screenshots show UI integration for all supply chain roles.
+These screenshots show UI integration for all supply chain roles and added in screenshots folder.
 
 ---
 
