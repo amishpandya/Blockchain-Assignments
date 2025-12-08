@@ -1,131 +1,140 @@
-README.md (W14 Dry Run Submission)
-TraceLite – Blockchain Supply Chain Management
+# TraceLite — Blockchain Supply Chain Management  
+W14 — Dry Run (Frontend Build)
 
-W14 — Dry Run (Poster / Pitch Rehearsal)
+This repository contains the Week 14 progress for the Blockchain Supply Chain project. The work completed this week focused on building the **frontend dashboards** for all actors in the supply chain.
 
-This repository contains the Week 14 Dry Run deliverables for the Blockchain Project. The goal of the dry run is to demonstrate the early MVP flow, poster draft, and demo script, and to simulate the 5-minute pitch flow for Week 15–16 final presentations.
+The current implementation supports the **full user interface flow**, including government registration, manufacturer product creation, and product movement through distributor, retailer, and customer views.
 
-All required artifacts are located in docs/demo/.
+All screenshots attached in the repository demonstrate the implemented UI.
 
-1. Current Implementation Status (Week 14)
+---
 
-The following components have been implemented:
+## 1. Work Completed in Week 14
 
-Frontend UI
+### 1.1 Frontend Dashboards Implemented
 
-Dedicated dashboards for all five roles:
+#### Government Dashboard
+- Displays connected wallet address
+- Role: Government
+- Register New User form
+  - Wallet address input
+  - User/Organization name input
+  - Role assignment dropdown
+  - Register User button
 
-Government
+#### Manufacturer Dashboard
+- Displays connected wallet address
+- Role: Manufacturer
+- Create New Product form
+  - Product name input
+  - Description input
+  - Optional metadata (IPFS hash or JSON)
+  - Create Product button
+- My Products placeholder section
 
-Manufacturer
+#### Distributor Dashboard
+- Displays connected wallet address
+- Role: Distributor
+- Two main actions:
+  - Receive from Manufacturer
+    - Product ID input
+    - Receive Product button
+  - Ship to Retailer
+    - Product ID input
+    - Retailer address input
+    - Ship to Retailer button
 
-Distributor
+#### Retailer Dashboard
+- Displays connected wallet address
+- Role: Retailer
+- Two main actions:
+  - Receive from Distributor
+    - Product ID input
+    - Receive Product button
+  - Sell to Customer
+    - Product ID input
+    - Customer address input
+    - Sell to Customer button
 
-Retailer
+#### Customer Dashboard
+- Displays connected wallet address
+- Role: Customer
+- Confirm Product Delivery form
+  - Product ID input
+  - Confirm Delivery button
 
-Customer
+#### Product Tracker
+- Product search input by ID
+- Access control note shown
+- Placeholder for product status and details
 
-Role based access logic in frontend
+Each dashboard is driven by the connected MetaMask wallet address and its assigned role.
 
-User registration flow from Government dashboard
+---
 
-Product creation form for Manufacturer
+## 2. Core Flow Represented in UI
 
-Product movement forms for Distributor and Retailer
+The implemented UI demonstrates the intended supply chain sequence:
 
-Delivery confirmation flow for Customer
+1. Government registers new users and assigns roles.
+2. Manufacturer creates a product with a name, description, and optional metadata.
+3. Distributor receives the product from the manufacturer and ships it to a retailer.
+4. Retailer receives the product and sells it to a customer.
+5. Customer confirms delivery using the product ID.
 
-Product tracker placeholder integrated
+These steps are shown through separate role-based dashboards.
 
-Screens Implemented
+---
 
-Government registers users and assigns roles
+## 3. On-Chain Integration Status
 
-Manufacturer creates products with optional metadata (IPFS/JSON)
+At this stage, on-chain functionality is not demonstrated in the dry run.  
+MetaMask and network availability issues prevented on-chain transactions during testing.
 
-Distributor receives from manufacturer and ships to retailer
+The dashboards are implemented and prepared for smart contract integration with:
+- wallet connection
+- role-based rendering
+- product ID input
+- address input fields
 
-Retailer receives from distributor and sells to customer
+Contract interaction hooks will be added next.
 
-Customer confirms delivery using a Product ID
+---
 
-The UI supports an end-to-end flow for supply-chain movement.
+## 4. Supporting Evidence
 
-2. Technical Scope (W14)
+Screenshots included in the repository show:
+- Government Dashboard
+- Manufacturer Product Creation
+- Distributor Receive and Ship views
+- Retailer Receive and Sell views
+- Customer Confirm Delivery view
+- Product Tracker section
 
-Architecture Elements
+These screenshots show UI integration for all supply chain roles.
 
-Smart contract integration planned through web3 provider
+---
 
-MetaMask wallet connection integrated in UI
+## 5. Planned Work (Week 15 onward)
 
-DIDLab network target configuration
+Next steps include:
+- Integrate smart contract functions into frontend actions
+- Register users on-chain
+- Create product on-chain
+- Track product state transitions
+- Display product history in Product Tracker
+- Add IPFS upload for metadata
+- Record demo video end-to-end
+- Prepare poster content with architecture overview and value proposition
 
-IPFS metadata field integrated in product creation
+---
 
-Security Elements
+## Submission
 
-Role based access control for all core actions
+This repository link on GitHub is submitted for the Week 14 Dry Run as requested in Canvas.
 
-Restricted product tracking for registered users
-
-Metric Placeholder
-
-Transaction flow, confirmation latency, and gas consumption are planned as the Week 15 metric demonstration once network conditions stabilize.
-
-3. Demo Script
-
-The demo script for the 5-minute flow is available here:
-
-docs/demo/DEMO_SCRIPT.md
-
-It includes the step by step sequence for:
-
-registering a manufacturer
-
-creating a product
-
-transferring the product through the supply chain
-
-confirming delivery at the customer wallet
-
-The script shows expected UI outputs and a fallback path.
-
-4. Poster Draft
-
-The poster draft in PDF format is included here:
-
-docs/demo/poster.pdf
-
-The poster includes:
-
-problem summary
-
-solution overview
-
-five-role flow diagram
-
-architecture outline
-
-value proposition
-
-metric and security placeholders
-
-5. Screen Recording Status
-
-The project requires a short 2–3 minute demo clip.
-A UI walkthrough video will be recorded when the underlying network allows reliable transactions.
-
-At the time of this submission, MetaMask and the DIDLab network were intermittently unavailable for transaction confirmation, so a full on-chain recording is not included.
-
-The demo script reflects the intended actions and expected outputs.
-
-Submission for W14 Dry Run
-
-The GitHub link to this repository serves as the single submission for the W14 Dry Run as requested in Canvas.
-
-Team
-
-Group submission for the Blockchain Project
-Fall 2025 Semester
+Group submission for the Blockchain Project  
+Fall 2025  
 University of Missouri – Kansas City
+
+---
